@@ -1,0 +1,4 @@
+interface:
+  display_name: "ai-architecture-visuals｜AI建筑视觉图"
+  short_description: "生成场地分析、体块、轴测、竞赛效果图等十二类建筑视觉表达图"
+  default_prompt: "使用 $ai-architecture-visuals 将我的建筑项目转化为合适的建筑视觉表达图。"
